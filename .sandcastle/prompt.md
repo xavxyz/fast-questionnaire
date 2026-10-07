@@ -20,7 +20,7 @@ asks for.
 
 ## Rules
 
-**Vocabulary.** If `CONTEXT.md` exists at the repository root, read it first and
+**Vocabulary.** If `GLOSSARY.md` exists at the repository root, read it first and
 use its terms exactly — in identifiers, test names, comments and commit
 messages. Read any ADR under `docs/adr/` that touches the area you work in, and
 do not contradict one silently. Otherwise, the issue's own terms (Questionnaire,
